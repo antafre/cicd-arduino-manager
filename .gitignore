@@ -1,0 +1,6 @@
+/cicd-arduino-manager
+/cicd-arduino-manager-*
+.env
+.idea/
+.vscode/
+*.iml
