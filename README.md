@@ -11,4 +11,12 @@ Arduino Manager Go GUI (Fyne) CI/CD with binaries in GitHub Releases (задан
 - [`.github/workflows/ci.yml`](./.github/workflows/ci.yml)
 
 ## Реальные запуски Actions
-- Actions: https://github.com/antafre/cicd-arduino-manager/actions
+- Успешный run (тег v1.0.0): https://github.com/antafre/cicd-arduino-manager/actions/runs/50594820011
+- Все runs: https://github.com/antafre/cicd-arduino-manager/actions
+
+## Release
+- v1.0.0: https://github.com/antafre/cicd-arduino-manager/releases/tag/v1.0.0
+
+## Примечание
+- Исходный `main.go` из методички содержал повреждённые символы (`©Item` вместо `&copyItem`) — исправлено для успешной сборки.
+- Среда сборки/проверки headless: приложение собирается и публикуется, но окно GUI в CI не открывается (нет дисплея) — приложение запускается на машине пользователя.
